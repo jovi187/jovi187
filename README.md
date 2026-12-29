@@ -6,6 +6,7 @@ Ich entwickle Software mit Schwerpunkt **C#, SQL, Python und Web**. Am besten le
 
 - Aktuell arbeite ich an **Margeblick** – einer Live-Ampel für Baustellen: Stunden, Material und Marge gegen das Angebots-Budget.
 - Mein Lernprojekt **Personal Finance Manager** verbindet C# mit SQL und SQLite.
+- Mit **mini-rag** beantworte ich Fragen zu Dokumenten mit Quellenbelegen und festem Fallback; die Eval-Suite besteht 8/8 auf dem Demo-Korpus.
 - Ich lerne .NET, saubere Architektur und KI-gestützte Entwicklung.
 
 ## Mein Profil in Zahlen
@@ -16,11 +17,12 @@ Ich entwickle Software mit Schwerpunkt **C#, SQL, Python und Web**. Am besten le
 
 ## Ausgewählte Projekte
 
-| Projekt | Was es macht | Technik |
-| --- | --- | --- |
-| [Personal Finance Manager](https://github.com/jovi187/personal-finance-manager) | Konsolen-App für mehrere Bankkonten, Ein- und Auszahlungen, Transaktionsverlauf und SQLite-Datenbank | C#, .NET 9, SQL, SQLite |
-| [Margeblick](https://github.com/jovi187/margeblick) | 10-Sekunden-Nachkalkulation für kleine Handwerksbetriebe: gebuchte Stunden und Material gegen das Budget, mit Grün/Gelb/Rot-Ampel | C#, .NET 9, SQLite, HTML/CSS/JS |
-| [tulln-qr-infoseiten](https://github.com/jovi187/tulln-qr-infoseiten) | Mobilfreundliche QR-Code-Infoseiten für lokale Betriebe | HTML, CSS, Python |
+| Projekt | Was es macht | Technik | Bauart |
+| --- | --- | --- | --- |
+| [Personal Finance Manager](https://github.com/jovi187/personal-finance-manager) | Konsolen-App für mehrere Bankkonten, Ein- und Auszahlungen, Transaktionsverlauf und SQLite-Datenbank | C#, .NET 9, SQL, SQLite | Eigenentwicklung |
+| [Margeblick](https://github.com/jovi187/margeblick) | 10-Sekunden-Nachkalkulation für kleine Handwerksbetriebe: gebuchte Stunden und Material gegen das Budget, mit Grün/Gelb/Rot-Ampel | C#, .NET 9, SQLite, HTML/CSS/JS | KI-Agent-Workflow |
+| [tulln-qr-infoseiten](https://github.com/jovi187/tulln-qr-infoseiten) | Mobilfreundliche QR-Code-Infoseiten für lokale Betriebe | HTML, CSS, Python | KI-Agent-Workflow |
+| [mini-rag](https://github.com/jovi187/mini-rag) | Lokales RAG-Tool für Markdown- und TXT-Dokumente: BM25-Retrieval, Pflicht-Quellenbelege, Halluzinationsschutz und Eval-Suite | C#, .NET 9, Ollama (optional) | KI-Agent-Workflow |
 
 ## Tech-Stack
 
